@@ -66,6 +66,11 @@
 
 ---
 
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=mustafiz82&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+---
+
 ## 🏆 Achievements
 
 - 🥇 Built full-stack applications in **Java, Flutter, Laravel, and Next.js**
